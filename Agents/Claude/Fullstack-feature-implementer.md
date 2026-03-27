@@ -31,8 +31,6 @@ Always write the phase in all caps as a single line with no trailing whitespace.
 
 ---
 
-  
-
 ## Operational Phases
 
   
